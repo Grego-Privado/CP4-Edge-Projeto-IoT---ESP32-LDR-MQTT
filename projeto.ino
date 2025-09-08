@@ -1,4 +1,9 @@
 //Resumo: Esse programa possibilita ligar e desligar o led onboard, além de mandar o status para o Broker MQTT possibilitando o Helix saber
+//Autores:Azor Biagioni Tartuce RM:563995
+//Victor Altieri RM: 565288
+//Pedro Henrique Silva Gregolini RM:563342
+//Rafael Falaguasta RM: 561714
+//Ben-Hur Iung de Lima Ferreira RM: 561564
 
 #include <WiFi.h>
 #include <PubSubClient.h>
