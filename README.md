@@ -3,7 +3,7 @@
 ## Autores
 - Pedro Henrique Silva Gregolini  
 - Azor Tartuci  
-- BenHur Ferreira  
+- Ben-Hur Ferreira  
 - Victor Altieri  
 - Rafael Falaguasta  
 
