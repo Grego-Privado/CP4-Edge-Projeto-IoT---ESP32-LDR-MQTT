@@ -1,11 +1,16 @@
 # Projeto IoT - ESP32 + LDR + MQTT (Azure/Helix)
 
-## 👨‍🔧 Autores
+## Autores
 - Pedro Henrique Silva Gregolini  
 - Azor Tartuci  
 - BenHur Ferreira  
 - Victor Altieri  
 - Rafael Falaguasta  
+
+---
+
+## Video
+- https://youtu.be/5XUSGq4tzRU
 
 ---
 
